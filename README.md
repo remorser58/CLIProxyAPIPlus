@@ -1,28 +1,3 @@
-<!-- multilingual-discovery:start -->
-**CLI Proxy API Plus** — CLI Proxy API Plus is a Go gateway that exposes compatible model APIs, manages provider authentication, and offers streaming and an embeddable SDK.
-
-[English](README.md) · [日本語](README_JA.md) · [한국어](README_KO.md) · [简体中文](README_CN.md)
-
-日本語: OpenAI・Claude・Gemini互換のAPIを提供し、認証とストリーミングを扱うGo製プロキシです。
-
-Fork of [jc01rho/CLIProxyAPIPlus](https://github.com/jc01rho/CLIProxyAPIPlus). See the linked project documentation for upstream authorship, distribution and license terms.
-
-**Start here:** [Configuration example](config.example.yaml) · [Go SDK guide](docs/sdk-usage.md) · [License](LICENSE)
-
-<details>
-<summary>Quick answers</summary>
-
-**Is this the original CLIProxyAPI project?**
-
-This repository is a fork of jc01rho/CLIProxyAPIPlus, itself derived from router-for-me/CLIProxyAPI. The original feature and attribution sections remain below.
-
-**Are all client and provider features interchangeable?**
-
-No. Provider executors and protocol translation differ, and the README explicitly limits compatibility claims for third-party clients. Check the relevant provider and SDK documentation.
-
-</details>
-<!-- multilingual-discovery:end -->
-
 <div align="center">
 
 # CLI Proxy API Plus
